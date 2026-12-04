@@ -17,7 +17,7 @@
 
 </div>
 
-> Last updated: 2026-12-04 15:40 (UTC+8)| [中文](./README.md) | [English](./README_EN.md) | 한국어 | [日本語](./README_JA.md) | [Español](./README_ES.md) | [Deutsch](./README_DE.md)
+> Last updated: 2026-12-05 04:36 (UTC+8)| [中文](./README.md) | [English](./README_EN.md) | 한국어 | [日本語](./README_JA.md) | [Español](./README_ES.md) | [Deutsch](./README_DE.md)
 
 ---
 
@@ -165,10 +165,10 @@ prompt = "Implement an LRU cache with TTL expiration in Python"
 <!-- GROK_PRICE_TABLE_START -->
 | Model | Cheapest Group | Ratio | Input($/M) | Output($/M) | Premium Group | Ratio | Input($/M) | Output($/M) | Out/In |
 |-------|---------------|-------|-----------|------------|--------------|-------|-----------|------------|--------|
-| `grok-4.7` | Cli-Grok-1 | 0.15x | $0.29 | $0.88 | Cli-Grok-2 | 0.21x | $0.41 | $1.24 | 3x |
-| `grok-4.6` | Cli-Grok-1 | 0.15x | $0.29 | $0.88 | Cli-Grok-2 | 0.21x | $0.41 | $1.24 | 3x |
+| `grok-4.7` | Cli-Grok-1 | 0.15x | $0.29 | $0.88 | Xai-Grok-1 | 0.88x | $1.76 | $5.29 | 3x |
+| `grok-4.6` | Cli-Grok-1 | 0.15x | $0.29 | $0.88 | Xai-Grok-1 | 0.88x | $1.76 | $5.29 | 3x |
 | `grok-4.5` | Cli-Grok-1 | 0.15x | $0.29 | $0.88 | Xai-Grok-1 | 0.88x | $1.76 | $5.29 | 3x |
-| `grok-4.3` | Azure-Grok-1 | 0.15x | $0.18 | $0.37 | Cli-Grok-2 | 0.21x | $0.26 | $0.51 | 2x |
+| `grok-4.3` | Azure-Grok-1 | 0.15x | $0.18 | $0.37 | Xai-Grok-1 | 0.88x | $1.10 | $2.21 | 2x |
 | `grok-4` | Cli-Grok-1 | 0.15x | $0.44 | $2.21 | Cli-Grok-2 | 0.21x | $0.62 | $3.09 | 5x |
 
 <!-- GROK_PRICE_TABLE_END -->
