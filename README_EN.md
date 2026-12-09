@@ -17,7 +17,7 @@
 
 </div>
 
-> Last updated: 2026-12-09 11:35 (UTC+8)| [中文](./README.md) | [한국어](./README_KO.md) | [日本語](./README_JA.md) | [Español](./README_ES.md) | [Deutsch](./README_DE.md) | English
+> Last updated: 2026-12-10 04:25 (UTC+8)| [中文](./README.md) | [한국어](./README_KO.md) | [日本語](./README_JA.md) | [Español](./README_ES.md) | [Deutsch](./README_DE.md) | English
 
 ---
 
@@ -120,7 +120,7 @@ prompt = "Implement an LRU cache with TTL expiration in Python"
 | `claude-fable-5-1` | Claude-Code-… | 0.35x | $3.53 | $17.65 | AWS-Claude-3 | 2.2x | $22.00 | $110.00 | 5x |
 | `claude-fable-5-2` | Claude-Code-… | 0.35x | $2.82 | $14.12 | AWS-Claude-3 | 2.2x | $17.60 | $88.00 | 5x |
 | `claude-haiku-4-5-20251001` | Kiro-Claude-… | 0.18x | $0.18 | $0.88 | AWS-Claude-3 | 2.2x | $2.20 | $11.00 | 5x |
-| `claude-opus-4-5-20251101` | AWS-Bedrock-… | 1.18x | $5.88 | $29.41 | AWS-Claude-3 | 2.2x | $11.00 | $55.00 | 5x |
+| `claude-opus-4-5-20251101` | AWS-Claude-2 | 1.76x | $8.82 | $44.12 | AWS-Claude-3 | 2.2x | $11.00 | $55.00 | 5x |
 | `claude-opus-4-6` | Kiro-Claude-… | 0.18x | $0.88 | $4.41 | AWS-Claude-3 | 2.2x | $11.00 | $55.00 | 5x |
 | `claude-opus-4-7` | Kiro-Claude-… | 0.18x | $0.88 | $4.41 | AWS-Claude-3 | 2.2x | $11.00 | $55.00 | 5x |
 | `claude-opus-4-8` | Kiro-Claude-… | 0.18x | $0.88 | $4.41 | AWS-Claude-3 | 2.2x | $11.00 | $55.00 | 5x |
@@ -185,13 +185,13 @@ prompt = "Implement an LRU cache with TTL expiration in Python"
 | `kimi-k3` | Self-Deploye… | 0.6x | $1.80 | $9.00 | Kimi-2 | 2.2x | $6.60 | $33.00 | 5x |
 | `kimi-k2.7-code` | Self-Deploye… | 0.6x | $0.57 | $2.40 | Kimi-2 | 2.2x | $2.09 | $8.80 | 4.21x |
 | `kimi-k2.5` | Self-Deploye… | 1x | $0.60 | $3.15 | Kimi-2 | 2.2x | $1.32 | $6.93 | 5.25x |
-| `doubao-seed-2-1-pro-260628` | Doubao-2 | 1.5x | $1.35 | $6.75 | Doubao-3 | 2.2x | $1.98 | $9.90 | 5x |
-| `doubao-seed-1-6-250615` | Doubao-2 | 1.5x | $0.18 | $1.80 | Doubao-3 | 2.2x | $0.26 | $2.64 | 10x |
+| `doubao-seed-2-1-pro-260628` | Volcengine-2 | 1.5x | $1.35 | $6.75 | Volcengine-3 | 2.2x | $1.98 | $9.90 | 5x |
+| `doubao-seed-1-6-250615` | Volcengine-2 | 1.5x | $0.18 | $1.80 | Volcengine-3 | 2.2x | $0.26 | $2.64 | 10x |
 | `MiniMax-M3` | Self-Deploye… | 1x | $0.30 | $1.20 | Self-Deploye… | 1.5x | $0.45 | $1.80 | 4x |
 | `MiniMax-M2.7` | Hailuo-3 | 2.2x | $0.66 | $2.64 | - | - | - | - | 4x |
 | `qwen3.8-flash` | Self-Deploye… | 1x | $0.15 | $0.47 | Alibaba-3 | 2.2x | $0.33 | $1.03 | 3.13x |
 | `qwen3.8-27b` | Self-Deploye… | 1.5x | $0.75 | $4.50 | Alibaba-3 | 2.2x | $1.10 | $6.60 | 6x |
-| `qwen3.8-max-0902` | Self-Deploye… | 1x | $2.00 | $6.00 | Alibaba-3 | 2.2x | $4.40 | $13.20 | 3x |
+| `qwen3.8-omni-flash` | Self-Deploye… | 1x | $0.15 | $0.47 | Alibaba-3 | 2.2x | $0.33 | $1.03 | 3.13x |
 
 <!-- CN_MODEL_PRICE_TABLE_END -->
 
