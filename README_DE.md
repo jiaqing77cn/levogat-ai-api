@@ -17,7 +17,7 @@
 
 </div>
 
-> Last updated: 2026-12-16 13:47 (UTC+8)| [中文](./README.md) | [English](./README_EN.md) | [한국어](./README_KO.md) | [日本語](./README_JA.md) | [Español](./README_ES.md) | Deutsch
+> Last updated: 2026-12-17 00:57 (UTC+8)| [中文](./README.md) | [English](./README_EN.md) | [한국어](./README_KO.md) | [日本語](./README_JA.md) | [Español](./README_ES.md) | Deutsch
 
 ---
 
@@ -100,7 +100,7 @@ prompt = "Implement an LRU cache with TTL expiration in Python"
 | `gpt-6.1-terra` | Codex-Gpt-1 | 0.07x | $0.07 | $0.37 | Azure-Gpt-6 | 1.8x | $1.80 | $9.00 | 5x |
 | `gpt-6.2-astra` | Codex-Gpt-1 | 0.07x | $0.59 | $2.94 | Azure-Gpt-6 | 1.8x | $14.40 | $72.00 | 5x |
 | `gpt-6.2-sol` | Codex-Gpt-1 | 0.07x | $0.15 | $0.74 | Azure-Gpt-6 | 1.8x | $3.60 | $18.00 | 5x |
-| `gpt-6.3-astra` | Codex-Gpt-1 | 0.07x | $0.59 | $2.94 | Openai-Gpt-2 | 1.47x | $11.76 | $58.82 | 5x |
+| `gpt-6.3-astra` | Codex-Gpt-1 | 0.07x | $0.59 | $2.94 | Azure-Gpt-6 | 1.8x | $14.40 | $72.00 | 5x |
 | `gpt-5.6-sol` | Codex-Gpt-1 | 0.07x | $0.37 | $2.21 | Azure-Gpt-6 | 1.8x | $9.00 | $54.00 | 6x |
 | `gpt-5.6-luna` | Azure-Gpt-4 | 0.88x | $0.18 | $1.06 | Azure-Gpt-6 | 1.8x | $0.36 | $2.16 | 6x |
 | `gpt-5.6-terra` | Codex-Gpt-1 | 0.07x | $0.15 | $0.88 | Azure-Gpt-6 | 1.8x | $3.60 | $21.60 | 6x |
@@ -126,7 +126,7 @@ prompt = "Implement an LRU cache with TTL expiration in Python"
 | `claude-opus-4-8` | Kiro-Claude-… | 0.18x | $0.88 | $4.41 | AWS-Claude-3 | 2.2x | $11.00 | $55.00 | 5x |
 | `claude-opus-5` | Kiro-Claude-… | 0.18x | $0.88 | $4.41 | AWS-Claude-3 | 2.2x | $11.00 | $55.00 | 5x |
 | `claude-opus-5-5` | Kiro-Claude-… | 0.18x | $0.71 | $3.53 | AWS-Claude-3 | 2.2x | $8.80 | $44.00 | 5x |
-| `claude-sonnet-4-6` | Kiro-Claude-… | 0.18x | $0.53 | $2.65 | Claude-Code-… | 0.9x | $2.70 | $13.50 | 5x |
+| `claude-sonnet-4-6` | Kiro-Claude-… | 0.18x | $0.53 | $2.65 | AWS-Claude-3 | 2.2x | $6.60 | $33.00 | 5x |
 | `claude-sonnet-5` | Kiro-Claude-… | 0.18x | $0.35 | $1.76 | AWS-Claude-3 | 2.2x | $4.40 | $22.00 | 5x |
 
 <!-- CLAUDE_PRICE_TABLE_END -->
@@ -136,14 +136,14 @@ prompt = "Implement an LRU cache with TTL expiration in Python"
 <!-- GEMINI_PRICE_TABLE_START -->
 | Model | Cheapest Group | Ratio | Input($/M) | Output($/M) | Premium Group | Ratio | Input($/M) | Output($/M) | Out/In |
 |-------|---------------|-------|-----------|------------|--------------|-------|-----------|------------|--------|
-| `gemini-3.8-flash` | Aistudio-Gem… | 0.53x | $0.40 | $1.99 | Aistudio-Gem… | 1.91x | $1.43 | $7.17 | 5x |
-| `gemini-3.8-flash-tts` | Aistudio-Gem… | 0.88x | $0.44 | $7.94 | Aistudio-Gem… | 1.91x | $0.96 | $17.21 | 18x |
-| `gemini-3.7-flash` | Vertex-Gemin… | 1.8x | $1.35 | $6.75 | - | - | - | - | 5x |
-| `gemini-3.5-flash` | Vertex-Gemin… | 0.6x | $0.90 | $5.40 | Vertex-Gemin… | 1.8x | $2.70 | $16.20 | 6x |
-| `gemini-3.5-flash-lite` | Anti-Gemini-… | 0.3x | $0.09 | $0.75 | Aistudio-Gem… | 1.91x | $0.57 | $4.78 | 8.33x |
-| `gemini-3-pro-image` | Aistudio-Gem… | 0.35x | $0.00 | $0.00 | Aistudio-Gem… | 1.91x | $0.00 | $0.00 | 0x |
-| `gemini-3-pro-image-preview` | Aistudio-Gem… | 0.35x | $0.00 | $0.00 | Aistudio-Gem… | 1.91x | $0.00 | $0.00 | 0x |
-| `gemini-3-pro-preview` | Vertex-Gemin… | 0.6x | $1.20 | $7.20 | Aistudio-Gem… | 1.91x | $3.82 | $22.94 | 6x |
+| `gemini-3.8-flash` | Discounted-G… | 0.29x | $0.22 | $1.08 | Aistudio-Gem… | 1.91x | $1.43 | $7.17 | 5x |
+| `gemini-3.8-flash-tts` | Aistudio-Gem… | 0.75x | $0.38 | $6.75 | Aistudio-Gem… | 1.91x | $0.96 | $17.21 | 18x |
+| `gemini-3.7-flash` | Vertex-Gemin… | 0.75x | $0.56 | $2.81 | Vertex-Gemin… | 1.8x | $1.35 | $6.75 | 5x |
+| `gemini-3.5-flash` | Vertex-Gemin… | 0.75x | $1.12 | $6.75 | Vertex-Gemin… | 1.8x | $2.70 | $16.20 | 6x |
+| `gemini-3.5-flash-lite` | Discounted-G… | 0.29x | $0.09 | $0.72 | Aistudio-Gem… | 1.91x | $0.57 | $4.78 | 8.33x |
+| `gemini-3-pro-image` | Aistudio-Gem… | 0.6x | $0.00 | $0.00 | Aistudio-Gem… | 1.91x | $0.00 | $0.00 | 0x |
+| `gemini-3-pro-image-preview` | Aistudio-Gem… | 0.6x | $0.00 | $0.00 | Aistudio-Gem… | 1.91x | $0.00 | $0.00 | 0x |
+| `gemini-3-pro-preview` | Vertex-Gemin… | 0.75x | $1.50 | $9.00 | Aistudio-Gem… | 1.91x | $3.82 | $22.94 | 6x |
 
 <!-- GEMINI_PRICE_TABLE_END -->
 
@@ -153,6 +153,7 @@ prompt = "Implement an LRU cache with TTL expiration in Python"
 | Model | Cheapest Group | Ratio | Input($/M) | Output($/M) | Premium Group | Ratio | Input($/M) | Output($/M) | Out/In |
 |-------|---------------|-------|-----------|------------|--------------|-------|-----------|------------|--------|
 | `deepseek-v4.1-flash` | Self-Deploye… | 0.6x | $0.18 | $0.72 | Alibaba-3 | 2.2x | $0.66 | $2.64 | 4x |
+| `deepseek-v4.1-flash-1214` | Self-Deploye… | 1x | $0.30 | $1.20 | deepseek-1 | 2.2x | $0.66 | $2.64 | 4x |
 | `deepseek-v4-pro` | Self-Deploye… | 0.6x | $0.79 | $2.38 | deepseek-1 | 2.2x | $2.90 | $8.71 | 3x |
 | `deepseek-v4-pro-0813` | deepseek-1 | 2.2x | $2.90 | $8.71 | - | - | - | - | 3x |
 | `deepseek-v4-flash-0731` | deepseek-1 | 2.2x | $0.97 | $2.90 | - | - | - | - | 3x |
@@ -182,7 +183,7 @@ prompt = "Implement an LRU cache with TTL expiration in Python"
 | `glm-5.3` | Self-Deploye… | 0.6x | $0.84 | $2.64 | Alibaba-3 | 2.2x | $3.08 | $9.68 | 3.14x |
 | `glm-5.3-flash` | Self-Deploye… | 0.6x | $0.09 | $0.30 | glm-1 | 2.2x | $0.33 | $1.10 | 3.33x |
 | `glm-5.2` | Self-Deploye… | 0.6x | $0.84 | $2.64 | Alibaba-3 | 2.2x | $3.08 | $9.68 | 3.14x |
-| `kimi-k3` | Self-Deploye… | 0.6x | $1.80 | $9.00 | Kimi-1 | 1.5x | $4.50 | $22.50 | 5x |
+| `kimi-k3` | Self-Deploye… | 0.6x | $1.80 | $9.00 | Kimi-2 | 2.2x | $6.60 | $33.00 | 5x |
 | `kimi-k2.7-code` | Self-Deploye… | 0.6x | $0.57 | $2.40 | Kimi-2 | 2.2x | $2.09 | $8.80 | 4.21x |
 | `kimi-k2.5` | Self-Deploye… | 1x | $0.60 | $3.15 | Kimi-2 | 2.2x | $1.32 | $6.93 | 5.25x |
 | `doubao-seed-2-1-pro-260628` | Volcengine-2 | 1.5x | $1.35 | $6.75 | Volcengine-3 | 2.2x | $1.98 | $9.90 | 5x |
