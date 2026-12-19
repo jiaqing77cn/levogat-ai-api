@@ -17,7 +17,7 @@
 
 </div>
 
-> Last updated: 2026-12-19 19:46 (UTC+8)| [中文](./README.md) | [English](./README_EN.md) | [한국어](./README_KO.md) | [日本語](./README_JA.md) | Español | [Deutsch](./README_DE.md)
+> Last updated: 2026-12-20 00:50 (UTC+8)| [中文](./README.md) | [English](./README_EN.md) | [한국어](./README_KO.md) | [日本語](./README_JA.md) | Español | [Deutsch](./README_DE.md)
 
 ---
 
@@ -184,7 +184,7 @@ prompt = "Implement an LRU cache with TTL expiration in Python"
 | `glm-5.3-flash` | Self-Deploye… | 0.6x | $0.09 | $0.30 | glm-1 | 2.2x | $0.33 | $1.10 | 3.33x |
 | `glm-5.2` | Self-Deploye… | 0.6x | $0.84 | $2.64 | Alibaba-3 | 2.2x | $3.08 | $9.68 | 3.14x |
 | `kimi-k3` | Self-Deploye… | 0.6x | $1.80 | $9.00 | Kimi-2 | 2.2x | $6.60 | $33.00 | 5x |
-| `kimi-k2.7-code` | Self-Deploye… | 0.6x | $0.57 | $2.40 | Kimi-2 | 2.2x | $2.09 | $8.80 | 4.21x |
+| `kimi-k2.7-code` | Self-Deploye… | 0.6x | $0.57 | $2.40 | Self-Deploye… | 1.5x | $1.42 | $6.00 | 4.21x |
 | `kimi-k2.5` | Self-Deploye… | 1x | $0.60 | $3.15 | Kimi-2 | 2.2x | $1.32 | $6.93 | 5.25x |
 | `doubao-seed-2-1-pro-260628` | Volcengine-2 | 1.5x | $1.35 | $6.75 | Volcengine-3 | 2.2x | $1.98 | $9.90 | 5x |
 | `doubao-seed-1-6-250615` | Volcengine-2 | 1.5x | $0.18 | $1.80 | Volcengine-3 | 2.2x | $0.26 | $2.64 | 10x |
