@@ -17,7 +17,7 @@
 
 </div>
 
-> Last updated: 2026-12-21 12:58 (UTC+8)| [中文](./README.md) | [English](./README_EN.md) | [한국어](./README_KO.md) | [日本語](./README_JA.md) | [Español](./README_ES.md) | Deutsch
+> Last updated: 2026-12-21 22:46 (UTC+8)| [中文](./README.md) | [English](./README_EN.md) | [한국어](./README_KO.md) | [日本語](./README_JA.md) | [Español](./README_ES.md) | Deutsch
 
 ---
 
@@ -120,13 +120,13 @@ prompt = "Implement an LRU cache with TTL expiration in Python"
 | `claude-fable-5-1` | Claude-Code-… | 0.35x | $3.53 | $17.65 | Claude-Code-… | 0.59x | $5.88 | $29.41 | 5x |
 | `claude-fable-5-2` | Claude-Code-… | 0.35x | $2.82 | $14.12 | Claude-Code-… | 0.59x | $4.71 | $23.53 | 5x |
 | `claude-haiku-4-5-20251001` | Kiro-Claude-… | 0.18x | $0.18 | $0.88 | AWS-Claude-3 | 2.2x | $2.20 | $11.00 | 5x |
-| `claude-opus-4-5-20251101` | AWS-Bedrock-… | 1.18x | $5.88 | $29.41 | AWS-Claude-2 | 1.76x | $8.82 | $44.12 | 5x |
+| `claude-opus-4-5-20251101` | AWS-Claude-2 | 1.76x | $8.82 | $44.12 | - | - | - | - | 5x |
 | `claude-opus-4-6` | Kiro-Claude-… | 0.18x | $0.88 | $4.41 | AWS-Claude-3 | 2.2x | $11.00 | $55.00 | 5x |
 | `claude-opus-4-7` | Kiro-Claude-… | 0.18x | $0.88 | $4.41 | AWS-Claude-3 | 2.2x | $11.00 | $55.00 | 5x |
 | `claude-opus-4-8` | Kiro-Claude-… | 0.18x | $0.88 | $4.41 | AWS-Claude-3 | 2.2x | $11.00 | $55.00 | 5x |
 | `claude-opus-5` | Kiro-Claude-… | 0.18x | $0.88 | $4.41 | AWS-Claude-3 | 2.2x | $11.00 | $55.00 | 5x |
 | `claude-opus-5-5` | Kiro-Claude-… | 0.18x | $0.71 | $3.53 | AWS-Claude-3 | 2.2x | $8.80 | $44.00 | 5x |
-| `claude-sonnet-4-6` | Kiro-Claude-… | 0.18x | $0.53 | $2.65 | Claude-Code-… | 0.59x | $1.76 | $8.82 | 5x |
+| `claude-sonnet-4-6` | Kiro-Claude-… | 0.18x | $0.53 | $2.65 | AWS-Bedrock-… | 1.18x | $3.53 | $17.65 | 5x |
 | `claude-sonnet-5` | Kiro-Claude-… | 0.18x | $0.35 | $1.76 | AWS-Claude-3 | 2.2x | $4.40 | $22.00 | 5x |
 
 <!-- CLAUDE_PRICE_TABLE_END -->
@@ -153,7 +153,7 @@ prompt = "Implement an LRU cache with TTL expiration in Python"
 | Model | Cheapest Group | Ratio | Input($/M) | Output($/M) | Premium Group | Ratio | Input($/M) | Output($/M) | Out/In |
 |-------|---------------|-------|-----------|------------|--------------|-------|-----------|------------|--------|
 | `deepseek-v4.1-flash` | Self-Deploye… | 0.6x | $0.18 | $0.72 | Alibaba-3 | 2.2x | $0.66 | $2.64 | 4x |
-| `deepseek-v4.1-flash-1214` | Self-Deploye… | 1x | $0.30 | $1.20 | deepseek-1 | 2.2x | $0.66 | $2.64 | 4x |
+| `deepseek-v4.1-flash-1214` | Self-Deploye… | 1x | $0.30 | $1.20 | Alibaba-3 | 2.2x | $0.66 | $2.64 | 4x |
 | `deepseek-v4-pro` | Self-Deploye… | 0.6x | $0.79 | $2.38 | deepseek-1 | 2.2x | $2.90 | $8.71 | 3x |
 | `deepseek-v4-pro-0813` | Self-Deploye… | 1x | $1.32 | $3.96 | deepseek-1 | 2.2x | $2.90 | $8.71 | 3x |
 | `deepseek-v4-flash-0731` | Self-Deploye… | 1x | $0.44 | $1.32 | deepseek-1 | 2.2x | $0.97 | $2.90 | 3x |
