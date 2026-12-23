@@ -17,7 +17,7 @@
 
 </div>
 
-> Last updated: 2026-12-23 06:53 (UTC+8)| [中文](./README.md) | [English](./README_EN.md) | 한국어 | [日本語](./README_JA.md) | [Español](./README_ES.md) | [Deutsch](./README_DE.md)
+> Last updated: 2026-12-23 13:38 (UTC+8)| [中文](./README.md) | [English](./README_EN.md) | 한국어 | [日本語](./README_JA.md) | [Español](./README_ES.md) | [Deutsch](./README_DE.md)
 
 ---
 
@@ -97,7 +97,7 @@ prompt = "Implement an LRU cache with TTL expiration in Python"
 | `gpt-6-luna` | Azure-Gpt-4 | 0.88x | $0.09 | $0.44 | Azure-Gpt-6 | 1.8x | $0.18 | $0.90 | 5x |
 | `gpt-6-sol` | Codex-Gpt-1 | 0.07x | $0.15 | $0.74 | Azure-Gpt-6 | 1.8x | $3.60 | $18.00 | 5x |
 | `gpt-6.1-sol` | Codex-Gpt-1 | 0.07x | $0.15 | $0.74 | Azure-Gpt-6 | 1.8x | $3.60 | $18.00 | 5x |
-| `gpt-6.1-terra` | Codex-Gpt-2 | 0.12x | $0.12 | $0.59 | Azure-Gpt-6 | 1.8x | $1.80 | $9.00 | 5x |
+| `gpt-6.1-terra` | Codex-Gpt-1 | 0.07x | $0.07 | $0.37 | Azure-Gpt-6 | 1.8x | $1.80 | $9.00 | 5x |
 | `gpt-6.2-astra` | Codex-Gpt-1 | 0.07x | $0.59 | $2.94 | Azure-Gpt-6 | 1.8x | $14.40 | $72.00 | 5x |
 | `gpt-6.2-sol` | Codex-Gpt-1 | 0.07x | $0.15 | $0.74 | Azure-Gpt-6 | 1.8x | $3.60 | $18.00 | 5x |
 | `gpt-6.3-astra` | Codex-Gpt-1 | 0.07x | $0.59 | $2.94 | Azure-Gpt-6 | 1.8x | $14.40 | $72.00 | 5x |
