@@ -17,7 +17,7 @@
 
 </div>
 
-> 最后更新：2026-12-23 21:28 (UTC+8) | [English](./README_EN.md) | [한국어](./README_KO.md) | [日本語](./README_JA.md) | [Español](./README_ES.md) | [Deutsch](./README_DE.md) | 中文
+> 最后更新：2026-12-24 06:44 (UTC+8) | [English](./README_EN.md) | [한국어](./README_KO.md) | [日本語](./README_JA.md) | [Español](./README_ES.md) | [Deutsch](./README_DE.md) | 中文
 
 **Levogat** 是面向国内用户的 **AI API 中转站**，提供 GPT-6.1、Claude Opus 5.5、Gemini 3.8、DeepSeek V4.1、Grok 4.7 等 **336+ 主流大模型**的 **免翻墙直连** 服务。完全兼容 OpenAI API 协议，支持 **Claude Code、Cursor、Codex、Gemini CLI、Dify** 等主流 AI 工具，一个 API Key 调用全球顶尖模型。
 
@@ -99,7 +99,7 @@ prompt = "用 Python 实现一个 LRU 缓存，带 TTL 过期"
 | `gpt-6-luna` | Azure-Gpt-4 | 0.88x | $0.09 | $0.44 | Azure-Gpt-6 | 1.8x | $0.18 | $0.90 | 5x |
 | `gpt-6-sol` | Codex-Gpt-1 | 0.07x | $0.15 | $0.74 | Azure-Gpt-6 | 1.8x | $3.60 | $18.00 | 5x |
 | `gpt-6.1-sol` | Codex-Gpt-1 | 0.07x | $0.15 | $0.74 | Azure-Gpt-6 | 1.8x | $3.60 | $18.00 | 5x |
-| `gpt-6.1-terra` | Codex-Gpt-2 | 0.12x | $0.12 | $0.59 | Azure-Gpt-6 | 1.8x | $1.80 | $9.00 | 5x |
+| `gpt-6.1-terra` | Codex-Gpt-1 | 0.07x | $0.07 | $0.37 | Azure-Gpt-6 | 1.8x | $1.80 | $9.00 | 5x |
 | `gpt-6.2-astra` | Codex-Gpt-1 | 0.07x | $0.59 | $2.94 | Azure-Gpt-6 | 1.8x | $14.40 | $72.00 | 5x |
 | `gpt-6.2-sol` | Codex-Gpt-1 | 0.07x | $0.15 | $0.74 | Azure-Gpt-6 | 1.8x | $3.60 | $18.00 | 5x |
 | `gpt-6.3-astra` | Codex-Gpt-1 | 0.07x | $0.59 | $2.94 | Azure-Gpt-6 | 1.8x | $14.40 | $72.00 | 5x |
@@ -168,10 +168,10 @@ prompt = "用 Python 实现一个 LRU 缓存，带 TTL 过期"
 <!-- GROK_PRICE_TABLE_START -->
 | 模型 | 最低价分组 | 倍率 | 输入($/M) | 输出($/M) | 推荐分组 | 倍率 | 输入($/M) | 输出($/M) | 出入比 |
 |------|-----------|------|-----------|-----------|---------|------|-----------|-----------|--------|
-| `grok-4.7` | Cli-Grok-1 | 0.15x | $0.29 | $0.88 | Xai-Grok-1 | 0.88x | $1.76 | $5.29 | 3x |
-| `grok-4.6` | Cli-Grok-1 | 0.15x | $0.29 | $0.88 | Xai-Grok-1 | 0.88x | $1.76 | $5.29 | 3x |
+| `grok-4.7` | Cli-Grok-1 | 0.15x | $0.29 | $0.88 | Cli-Grok-2 | 0.21x | $0.41 | $1.24 | 3x |
+| `grok-4.6` | Cli-Grok-1 | 0.15x | $0.29 | $0.88 | Cli-Grok-2 | 0.21x | $0.41 | $1.24 | 3x |
 | `grok-4.5` | Cli-Grok-1 | 0.15x | $0.29 | $0.88 | Xai-Grok-1 | 0.88x | $1.76 | $5.29 | 3x |
-| `grok-4.3` | Azure-Grok-1 | 0.15x | $0.18 | $0.37 | Xai-Grok-1 | 0.88x | $1.10 | $2.21 | 2x |
+| `grok-4.3` | Azure-Grok-1 | 0.15x | $0.18 | $0.37 | Cli-Grok-2 | 0.21x | $0.26 | $0.51 | 2x |
 | `grok-4` | Cli-Grok-1 | 0.15x | $0.44 | $2.21 | Cli-Grok-2 | 0.21x | $0.62 | $3.09 | 5x |
 
 <!-- GROK_PRICE_TABLE_END -->
@@ -182,7 +182,7 @@ prompt = "用 Python 实现一个 LRU 缓存，带 TTL 过期"
 | 模型 | 最低价分组 | 倍率 | 输入($/M) | 输出($/M) | 推荐分组 | 倍率 | 输入($/M) | 输出($/M) | 出入比 |
 |------|-----------|------|-----------|-----------|---------|------|-----------|-----------|--------|
 | `qwen3.8-max` | Self-Deploye… | 0.6x | $1.20 | $3.60 | Alibaba-3 | 2.2x | $4.40 | $13.20 | 3x |
-| `glm-5.3` | Self-Deploye… | 1x | $1.40 | $4.40 | glm-1 | 2.2x | $3.08 | $9.68 | 3.14x |
+| `glm-5.3` | Self-Deploye… | 0.6x | $0.84 | $2.64 | glm-1 | 2.2x | $3.08 | $9.68 | 3.14x |
 | `glm-5.3-flash` | Self-Deploye… | 0.6x | $0.09 | $0.30 | glm-1 | 2.2x | $0.33 | $1.10 | 3.33x |
 | `glm-5.2` | Self-Deploye… | 1x | $1.40 | $4.40 | Alibaba-3 | 2.2x | $3.08 | $9.68 | 3.14x |
 | `kimi-k3` | Self-Deploye… | 0.6x | $1.80 | $9.00 | Kimi-2 | 2.2x | $6.60 | $33.00 | 5x |
@@ -194,7 +194,7 @@ prompt = "用 Python 实现一个 LRU 缓存，带 TTL 过期"
 | `MiniMax-M2.7` | Hailuo-3 | 2.2x | $0.66 | $2.64 | - | - | - | - | 4x |
 | `qwen3.8-flash` | Self-Deploye… | 1x | $0.15 | $0.47 | Alibaba-3 | 2.2x | $0.33 | $1.03 | 3.13x |
 | `qwen3.8-27b` | Self-Deploye… | 1.5x | $0.75 | $4.50 | Alibaba-3 | 2.2x | $1.10 | $6.60 | 6x |
-| `qwen3.8-omni-flash` | Self-Deploye… | 1x | $0.15 | $0.47 | Alibaba-3 | 2.2x | $0.33 | $1.03 | 3.13x |
+| `qwen3.8-max-0902` | Self-Deploye… | 1x | $2.00 | $6.00 | Alibaba-3 | 2.2x | $4.40 | $13.20 | 3x |
 
 <!-- CN_MODEL_PRICE_TABLE_END -->
 
