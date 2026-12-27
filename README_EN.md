@@ -17,7 +17,7 @@
 
 </div>
 
-> Last updated: 2026-12-27 05:36 (UTC+8)| [中文](./README.md) | [한국어](./README_KO.md) | [日本語](./README_JA.md) | [Español](./README_ES.md) | [Deutsch](./README_DE.md) | English
+> Last updated: 2026-12-27 13:15 (UTC+8)| [中文](./README.md) | [한국어](./README_KO.md) | [日本語](./README_JA.md) | [Español](./README_ES.md) | [Deutsch](./README_DE.md) | English
 
 ---
 
@@ -138,7 +138,7 @@ prompt = "Implement an LRU cache with TTL expiration in Python"
 |-------|---------------|-------|-----------|------------|--------------|-------|-----------|------------|--------|
 | `gemini-3.8-flash` | Discounted-G… | 0.29x | $0.22 | $1.08 | Aistudio-Gem… | 1.91x | $1.43 | $7.17 | 5x |
 | `gemini-3.8-flash-tts` | Aistudio-Gem… | 0.75x | $0.38 | $6.75 | Aistudio-Gem… | 1.91x | $0.96 | $17.21 | 18x |
-| `gemini-3.7-flash` | Vertex-Gemin… | 0.75x | $0.56 | $2.81 | Vertex-Gemin… | 1.8x | $1.35 | $6.75 | 5x |
+| `gemini-3.7-flash` | Vertex-Gemin… | 1.2x | $0.90 | $4.50 | Vertex-Gemin… | 1.8x | $1.35 | $6.75 | 5x |
 | `gemini-3.5-flash` | Vertex-Gemin… | 0.75x | $1.12 | $6.75 | Vertex-Gemin… | 1.8x | $2.70 | $16.20 | 6x |
 | `gemini-3.5-flash-lite` | Discounted-G… | 0.29x | $0.09 | $0.72 | Aistudio-Gem… | 1.91x | $0.57 | $4.78 | 8.33x |
 | `gemini-3-pro-image` | Aistudio-Gem… | 0.6x | $0.00 | $0.00 | Aistudio-Gem… | 1.91x | $0.00 | $0.00 | 0x |
