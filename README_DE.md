@@ -17,7 +17,7 @@
 
 </div>
 
-> Last updated: 2026-12-28 13:45 (UTC+8)| [中文](./README.md) | [English](./README_EN.md) | [한국어](./README_KO.md) | [日本語](./README_JA.md) | [Español](./README_ES.md) | Deutsch
+> Last updated: 2026-12-29 00:03 (UTC+8)| [中文](./README.md) | [English](./README_EN.md) | [한국어](./README_KO.md) | [日本語](./README_JA.md) | [Español](./README_ES.md) | Deutsch
 
 ---
 
@@ -97,13 +97,13 @@ prompt = "Implement an LRU cache with TTL expiration in Python"
 | `gpt-6-luna` | Azure-Gpt-4 | 0.88x | $0.09 | $0.44 | Azure-Gpt-6 | 1.8x | $0.18 | $0.90 | 5x |
 | `gpt-6-sol` | Codex-Gpt-1 | 0.07x | $0.15 | $0.74 | Azure-Gpt-6 | 1.8x | $3.60 | $18.00 | 5x |
 | `gpt-6.1-sol` | Codex-Gpt-1 | 0.07x | $0.15 | $0.74 | Azure-Gpt-6 | 1.8x | $3.60 | $18.00 | 5x |
-| `gpt-6.1-terra` | Azure-Gpt-3 | 0.44x | $0.44 | $2.20 | Azure-Gpt-6 | 1.8x | $1.80 | $9.00 | 5x |
+| `gpt-6.1-terra` | Codex-Gpt-1 | 0.07x | $0.07 | $0.37 | Azure-Gpt-6 | 1.8x | $1.80 | $9.00 | 5x |
 | `gpt-6.2-astra` | Codex-Gpt-1 | 0.07x | $0.59 | $2.94 | Azure-Gpt-6 | 1.8x | $14.40 | $72.00 | 5x |
 | `gpt-6.2-sol` | Codex-Gpt-1 | 0.07x | $0.15 | $0.74 | Azure-Gpt-6 | 1.8x | $3.60 | $18.00 | 5x |
 | `gpt-6.3-astra` | Codex-Gpt-1 | 0.07x | $0.59 | $2.94 | Azure-Gpt-6 | 1.8x | $14.40 | $72.00 | 5x |
 | `gpt-5.6-sol` | Codex-Gpt-1 | 0.07x | $0.37 | $2.21 | Azure-Gpt-6 | 1.8x | $9.00 | $54.00 | 6x |
 | `gpt-5.6-luna` | Azure-Gpt-4 | 0.88x | $0.18 | $1.06 | Azure-Gpt-6 | 1.8x | $0.36 | $2.16 | 6x |
-| `gpt-5.6-terra` | Azure-Gpt-3 | 0.44x | $0.88 | $5.28 | Azure-Gpt-6 | 1.8x | $3.60 | $21.60 | 6x |
+| `gpt-5.6-terra` | Codex-Gpt-1 | 0.07x | $0.15 | $0.88 | Azure-Gpt-6 | 1.8x | $3.60 | $21.60 | 6x |
 | `gpt-5.5` | Azure-Gpt-4 | 0.88x | $4.40 | $26.40 | Azure-Gpt-6 | 1.8x | $9.00 | $54.00 | 6x |
 | `gpt-5.4-pro` | Azure-Gpt-4 | 0.88x | $26.40 | $158.40 | Azure-Gpt-6 | 1.8x | $54.00 | $324.00 | 6x |
 | `gpt-5.4-mini` | Azure-Gpt-4 | 0.88x | $0.66 | $3.96 | Azure-Gpt-6 | 1.8x | $1.35 | $8.10 | 6x |
@@ -119,13 +119,13 @@ prompt = "Implement an LRU cache with TTL expiration in Python"
 | `claude-fable-5` | Claude-Code-… | 0.35x | $3.53 | $17.65 | Claude-Code-… | 0.59x | $5.88 | $29.41 | 5x |
 | `claude-fable-5-1` | Claude-Code-… | 0.35x | $3.53 | $17.65 | Claude-Code-… | 0.59x | $5.88 | $29.41 | 5x |
 | `claude-fable-5-2` | Claude-Code-… | 0.35x | $2.82 | $14.12 | Claude-Code-… | 0.59x | $4.71 | $23.53 | 5x |
-| `claude-haiku-4-5-20251001` | Kiro-Claude-… | 0.18x | $0.18 | $0.88 | AWS-Claude-3 | 2.2x | $2.20 | $11.00 | 5x |
+| `claude-haiku-4-5-20251001` | Kiro-Claude-… | 0.18x | $0.18 | $0.88 | AWS-Claude-2 | 1.76x | $1.76 | $8.82 | 5x |
 | `claude-opus-4-5-20251101` | AWS-Claude-2 | 1.76x | $8.82 | $44.12 | - | - | - | - | 5x |
-| `claude-opus-4-6` | Kiro-Claude-… | 0.18x | $0.88 | $4.41 | AWS-Claude-3 | 2.2x | $11.00 | $55.00 | 5x |
-| `claude-opus-4-7` | Kiro-Claude-… | 0.18x | $0.88 | $4.41 | AWS-Claude-3 | 2.2x | $11.00 | $55.00 | 5x |
-| `claude-opus-4-8` | Kiro-Claude-… | 0.18x | $0.88 | $4.41 | AWS-Claude-3 | 2.2x | $11.00 | $55.00 | 5x |
-| `claude-opus-5` | Kiro-Claude-… | 0.18x | $0.88 | $4.41 | AWS-Claude-3 | 2.2x | $11.00 | $55.00 | 5x |
-| `claude-opus-5-5` | Kiro-Claude-… | 0.18x | $0.71 | $3.53 | AWS-Claude-3 | 2.2x | $8.80 | $44.00 | 5x |
+| `claude-opus-4-6` | Kiro-Claude-… | 0.18x | $0.88 | $4.41 | Anthropic-Cl… | 2.2x | $11.00 | $55.00 | 5x |
+| `claude-opus-4-7` | Kiro-Claude-… | 0.18x | $0.88 | $4.41 | Anthropic-Cl… | 2.2x | $11.00 | $55.00 | 5x |
+| `claude-opus-4-8` | Kiro-Claude-… | 0.18x | $0.88 | $4.41 | Anthropic-Cl… | 2.2x | $11.00 | $55.00 | 5x |
+| `claude-opus-5` | Kiro-Claude-… | 0.18x | $0.88 | $4.41 | Anthropic-Cl… | 2.2x | $11.00 | $55.00 | 5x |
+| `claude-opus-5-5` | Kiro-Claude-… | 0.18x | $0.71 | $3.53 | Anthropic-Cl… | 2.2x | $8.80 | $44.00 | 5x |
 | `claude-opus-5-6` | Claude-Code-… | 0.35x | $1.41 | $7.06 | Claude-Code-… | 0.59x | $2.35 | $11.76 | 5x |
 | `claude-sonnet-4-6` | Kiro-Claude-… | 0.18x | $0.53 | $2.65 | AWS-Bedrock-… | 1.18x | $3.53 | $17.65 | 5x |
 
