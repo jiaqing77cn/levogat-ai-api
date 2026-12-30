@@ -17,7 +17,7 @@
 
 </div>
 
-> Last updated: 2026-12-30 07:20 (UTC+8)| [中文](./README.md) | [English](./README_EN.md) | [한국어](./README_KO.md) | [日本語](./README_JA.md) | [Español](./README_ES.md) | Deutsch
+> Last updated: 2026-12-30 13:49 (UTC+8)| [中文](./README.md) | [English](./README_EN.md) | [한국어](./README_KO.md) | [日本語](./README_JA.md) | [Español](./README_ES.md) | Deutsch
 
 ---
 
@@ -116,16 +116,16 @@ prompt = "Implement an LRU cache with TTL expiration in Python"
 <!-- CLAUDE_PRICE_TABLE_START -->
 | Model | Cheapest Group | Ratio | Input($/M) | Output($/M) | Premium Group | Ratio | Input($/M) | Output($/M) | Out/In |
 |-------|---------------|-------|-----------|------------|--------------|-------|-----------|------------|--------|
-| `claude-fable-5` | Claude-Code-… | 0.35x | $3.53 | $17.65 | Claude-Code-… | 0.59x | $5.88 | $29.41 | 5x |
-| `claude-fable-5-1` | Claude-Code-… | 0.35x | $3.53 | $17.65 | Claude-Code-… | 0.59x | $5.88 | $29.41 | 5x |
-| `claude-fable-5-2` | Claude-Code-… | 0.35x | $2.82 | $14.12 | Claude-Code-… | 0.59x | $4.71 | $23.53 | 5x |
+| `claude-fable-5` | Claude-Code-… | 0.35x | $3.53 | $17.65 | AWS-Claude-2 | 1.76x | $17.65 | $88.24 | 5x |
+| `claude-fable-5-1` | Claude-Code-… | 0.35x | $3.53 | $17.65 | AWS-Claude-2 | 1.76x | $17.65 | $88.24 | 5x |
+| `claude-fable-5-2` | Claude-Code-… | 0.35x | $2.82 | $14.12 | AWS-Claude-2 | 1.76x | $14.12 | $70.59 | 5x |
 | `claude-haiku-4-5-20251001` | Kiro-Claude-… | 0.18x | $0.18 | $0.88 | AWS-Claude-2 | 1.76x | $1.76 | $8.82 | 5x |
 | `claude-opus-4-6` | Kiro-Claude-… | 0.18x | $0.88 | $4.41 | Anthropic-Cl… | 2.2x | $11.00 | $55.00 | 5x |
 | `claude-opus-4-7` | Kiro-Claude-… | 0.18x | $0.88 | $4.41 | Anthropic-Cl… | 2.2x | $11.00 | $55.00 | 5x |
 | `claude-opus-4-8` | Kiro-Claude-… | 0.18x | $0.88 | $4.41 | Anthropic-Cl… | 2.2x | $11.00 | $55.00 | 5x |
 | `claude-opus-5` | Kiro-Claude-… | 0.18x | $0.88 | $4.41 | Anthropic-Cl… | 2.2x | $11.00 | $55.00 | 5x |
 | `claude-opus-5-5` | Kiro-Claude-… | 0.18x | $0.71 | $3.53 | Anthropic-Cl… | 2.2x | $8.80 | $44.00 | 5x |
-| `claude-opus-5-6` | Claude-Code-… | 0.35x | $1.41 | $7.06 | Claude-Code-… | 0.59x | $2.35 | $11.76 | 5x |
+| `claude-opus-5-6` | Claude-Code-… | 0.35x | $1.41 | $7.06 | AWS-Claude-2 | 1.76x | $7.06 | $35.29 | 5x |
 | `claude-sonnet-4-6` | Kiro-Claude-… | 0.18x | $0.53 | $2.65 | AWS-Bedrock-… | 1.18x | $3.53 | $17.65 | 5x |
 | `claude-sonnet-5` | Kiro-Claude-… | 0.18x | $0.35 | $1.76 | Anthropic-Cl… | 2.2x | $4.40 | $22.00 | 5x |
 
