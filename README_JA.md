@@ -17,7 +17,7 @@
 
 </div>
 
-> Last updated: 2026-12-30 13:49 (UTC+8)| [中文](./README.md) | [English](./README_EN.md) | [한국어](./README_KO.md) | 日本語 | [Español](./README_ES.md) | [Deutsch](./README_DE.md)
+> Last updated: 2026-12-30 21:57 (UTC+8)| [中文](./README.md) | [English](./README_EN.md) | [한국어](./README_KO.md) | 日本語 | [Español](./README_ES.md) | [Deutsch](./README_DE.md)
 
 ---
 
@@ -97,11 +97,11 @@ prompt = "Implement an LRU cache with TTL expiration in Python"
 | `gpt-6-luna` | Azure-Gpt-4 | 0.88x | $0.09 | $0.44 | Azure-Gpt-6 | 1.8x | $0.18 | $0.90 | 5x |
 | `gpt-6-sol` | Codex-Gpt-1 | 0.07x | $0.15 | $0.74 | Azure-Gpt-6 | 1.8x | $3.60 | $18.00 | 5x |
 | `gpt-6.1-sol` | Codex-Gpt-1 | 0.07x | $0.15 | $0.74 | Azure-Gpt-6 | 1.8x | $3.60 | $18.00 | 5x |
-| `gpt-6.1-terra` | Codex-Gpt-1 | 0.07x | $0.07 | $0.37 | Azure-Gpt-6 | 1.8x | $1.80 | $9.00 | 5x |
+| `gpt-6.1-terra` | Azure-Gpt-3 | 0.44x | $0.44 | $2.20 | Azure-Gpt-6 | 1.8x | $1.80 | $9.00 | 5x |
 | `gpt-6.2-astra` | Codex-Gpt-1 | 0.07x | $0.59 | $2.94 | Azure-Gpt-6 | 1.8x | $14.40 | $72.00 | 5x |
 | `gpt-6.2-sol` | Codex-Gpt-1 | 0.07x | $0.15 | $0.74 | Azure-Gpt-6 | 1.8x | $3.60 | $18.00 | 5x |
 | `gpt-6.3-astra` | Codex-Gpt-1 | 0.07x | $0.59 | $2.94 | Azure-Gpt-6 | 1.8x | $14.40 | $72.00 | 5x |
-| `gpt-5.6-sol` | Codex-Gpt-2 | 0.12x | $0.59 | $3.53 | Azure-Gpt-6 | 1.8x | $9.00 | $54.00 | 6x |
+| `gpt-5.6-sol` | Azure-Gpt-3 | 0.44x | $2.20 | $13.20 | Azure-Gpt-6 | 1.8x | $9.00 | $54.00 | 6x |
 | `gpt-5.6-luna` | Azure-Gpt-4 | 0.88x | $0.18 | $1.06 | Azure-Gpt-6 | 1.8x | $0.36 | $2.16 | 6x |
 | `gpt-5.6-terra` | Azure-Gpt-3 | 0.44x | $0.88 | $5.28 | Azure-Gpt-6 | 1.8x | $3.60 | $21.60 | 6x |
 | `gpt-5.5` | Azure-Gpt-4 | 0.88x | $4.40 | $26.40 | Azure-Gpt-6 | 1.8x | $9.00 | $54.00 | 6x |
@@ -137,7 +137,7 @@ prompt = "Implement an LRU cache with TTL expiration in Python"
 | Model | Cheapest Group | Ratio | Input($/M) | Output($/M) | Premium Group | Ratio | Input($/M) | Output($/M) | Out/In |
 |-------|---------------|-------|-----------|------------|--------------|-------|-----------|------------|--------|
 | `gemini-3.8-flash` | Discounted-G… | 0.29x | $0.22 | $1.08 | Aistudio-Gem… | 1.91x | $1.43 | $7.17 | 5x |
-| `gemini-3.8-flash-tts` | Aistudio-Gem… | 0.75x | $0.38 | $6.75 | Aistudio-Gem… | 1.91x | $0.96 | $17.21 | 18x |
+| `gemini-3.8-flash-tts` | Vertex-Gemin… | 1.8x | $0.90 | $16.20 | Aistudio-Gem… | 1.91x | $0.96 | $17.21 | 18x |
 | `gemini-3.7-flash` | Vertex-Gemin… | 1.2x | $0.90 | $4.50 | Vertex-Gemin… | 1.8x | $1.35 | $6.75 | 5x |
 | `gemini-3.5-flash` | Vertex-Gemin… | 0.75x | $1.12 | $6.75 | Vertex-Gemin… | 1.8x | $2.70 | $16.20 | 6x |
 | `gemini-3.5-flash-lite` | Discounted-G… | 0.29x | $0.09 | $0.72 | Aistudio-Gem… | 1.91x | $0.57 | $4.78 | 8.33x |
