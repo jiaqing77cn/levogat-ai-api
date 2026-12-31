@@ -17,7 +17,7 @@
 
 </div>
 
-> Last updated: 2026-12-31 13:51 (UTC+8)| [中文](./README.md) | [한국어](./README_KO.md) | [日本語](./README_JA.md) | [Español](./README_ES.md) | [Deutsch](./README_DE.md) | English
+> Last updated: 2026-12-31 22:12 (UTC+8)| [中文](./README.md) | [한국어](./README_KO.md) | [日本語](./README_JA.md) | [Español](./README_ES.md) | [Deutsch](./README_DE.md) | English
 
 ---
 
@@ -119,7 +119,7 @@ prompt = "Implement an LRU cache with TTL expiration in Python"
 | `claude-fable-5` | Claude-Code-… | 0.35x | $3.53 | $17.65 | AWS-Claude-2 | 1.76x | $17.65 | $88.24 | 5x |
 | `claude-fable-5-1` | Claude-Code-… | 0.35x | $3.53 | $17.65 | AWS-Claude-2 | 1.76x | $17.65 | $88.24 | 5x |
 | `claude-fable-5-2` | Claude-Code-… | 0.35x | $2.82 | $14.12 | AWS-Claude-2 | 1.76x | $14.12 | $70.59 | 5x |
-| `claude-haiku-4-5-20251001` | Kiro-Claude-… | 0.18x | $0.18 | $0.88 | AWS-Claude-2 | 1.76x | $1.76 | $8.82 | 5x |
+| `claude-haiku-4-5-20251001` | Claude-Code-… | 0.35x | $0.35 | $1.76 | AWS-Claude-2 | 1.76x | $1.76 | $8.82 | 5x |
 | `claude-opus-4-6` | Kiro-Claude-… | 0.18x | $0.88 | $4.41 | Anthropic-Cl… | 2.2x | $11.00 | $55.00 | 5x |
 | `claude-opus-4-7` | Kiro-Claude-… | 0.18x | $0.88 | $4.41 | Anthropic-Cl… | 2.2x | $11.00 | $55.00 | 5x |
 | `claude-opus-4-8` | Kiro-Claude-… | 0.18x | $0.88 | $4.41 | Anthropic-Cl… | 2.2x | $11.00 | $55.00 | 5x |
